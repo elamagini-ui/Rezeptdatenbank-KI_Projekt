@@ -1,0 +1,482 @@
+[
+    {
+        "name": "Kartoffel-Ei-Pfanne",
+        "dauer": "ca. 25 Minuten",
+        "portionen": "2",
+        "zutaten": [
+            "kartoffel",
+            "eier",
+            "zwiebel"
+        ],
+        "zutaten_anzeige": [
+            "4 Kartoffeln",
+            "3 Eier",
+            "1 Zwiebel"
+        ],
+        "anleitung": "Die Kartoffeln schälen und in kleine Würfel schneiden. Danach in einer Pfanne mit etwas Öl mehrere Minuten goldbraun anbraten. Währenddessen die Zwiebel klein schneiden und zu den Kartoffeln geben. Die Eier in einer Schüssel verquirlen, würzen und anschließend über die Kartoffeln geben. Alles einige Minuten stocken lassen und warm servieren."
+    },
+    {
+        "name": "Pasta mit Tomaten-Käse-Soße",
+        "dauer": "ca. 20 Minuten",
+        "portionen": "2",
+        "zutaten": [
+            "pasta",
+            "tomate",
+            "käse"
+        ],
+        "zutaten_anzeige": [
+            "200 g Pasta",
+            "ca. 2 Tomaten",
+            "100 g Käse"
+        ],
+        "anleitung": "Die Pasta in Salzwasser kochen, bis sie weich ist. Währenddessen die Tomaten klein schneiden und in einer Pfanne mit etwas Öl anbraten. Den Käse hinzufügen und langsam schmelzen lassen. Anschließend die fertige Pasta mit der Soße vermischen und kurz weiter erhitzen."
+    },
+    {
+        "name": "Tomaten-Omelett mit Käse",
+        "dauer": "ca. 15 Minuten",
+        "portionen": "1-2",
+        "zutaten": [
+            "eier",
+            "tomate",
+            "käse"
+        ],
+        "zutaten_anzeige": [
+            "3 Eier",
+            "ca. 1 Tomate",
+            "70 g Käse"
+        ],
+        "anleitung": "Die Tomate in kleine Stücke schneiden und kurz in einer Pfanne anbraten. Die Eier in einer Schüssel verquirlen und würzen. Danach die Eier über die Tomaten geben. Den Käse darüberstreuen und das Omelett bei mittlerer Hitze stocken lassen, bis es goldgelb ist."
+    },
+    {
+        "name": "Bratkartoffeln mit Zwiebeln und Käse",
+        "dauer": "ca. 30 Minuten",
+        "portionen": "2",
+        "zutaten": [
+            "kartoffel",
+            "zwiebel",
+            "käse"
+        ],
+        "zutaten_anzeige": [
+            "5 Kartoffeln",
+            "1 Zwiebel",
+            "80 g Käse"
+        ],
+        "anleitung": "Die Kartoffeln in dünne Scheiben schneiden und in einer Pfanne mit Öl knusprig anbraten. Danach die klein geschnittene Zwiebel hinzufügen und mitbraten. Kurz bevor alles fertig ist, den Käse darübergeben und schmelzen lassen. Die Bratkartoffeln warm servieren."
+    },
+    {
+        "name": "Pasta mit Ei und Käse",
+        "dauer": "ca. 20 Minuten",
+        "portionen": "2",
+        "zutaten": [
+            "pasta",
+            "eier",
+            "käse"
+        ],
+        "zutaten_anzeige": [
+            "200 g Pasta",
+            "2 Eier",
+            "80 g Käse"
+        ],
+        "anleitung": "Die Pasta kochen und anschließend abgießen. Die Eier mit etwas Käse verrühren. Danach alles zusammen in eine warme Pfanne geben und vorsichtig vermischen. Die Masse kurz erhitzen, bis die Eier leicht stocken und der Käse geschmolzen ist."
+    },
+    {
+        "name": "Kartoffelgratin mit Käse",
+        "dauer": "ca. 15 Minuten",
+        "portionen": "2",
+        "zutaten": [
+            "kartoffel",
+            "käse",
+            "zwiebel"
+        ],
+        "zutaten_anzeige": [
+            "4 Kartoffeln",
+            "80 g Käse",
+            "1 Zwiebel"
+        ],
+        "anleitung": "Die Zutaten vorbereiten und klein schneiden. Danach alles in einer Pfanne oder einem Topf mit etwas Öl anbraten oder kochen. Mit Gewürzen abschmecken und einige Minuten weiter erhitzen, bis alles fertig ist. Anschließend warm servieren."
+    },
+    {
+        "name": "Pasta mit Tomaten und Zwiebeln",
+        "dauer": "ca. 20 Minuten",
+        "portionen": "2",
+        "zutaten": [
+            "pasta",
+            "tomate",
+            "zwiebel"
+        ],
+        "zutaten_anzeige": [
+            "200 g Pasta",
+            "ca. 2 Tomaten",
+            "1 Zwiebel"
+        ],
+        "anleitung": "Die Zutaten vorbereiten und klein schneiden. Danach alles in einer Pfanne oder einem Topf mit etwas Öl anbraten oder kochen. Mit Gewürzen abschmecken und einige Minuten weiter erhitzen, bis alles fertig ist. Anschließend warm servieren."
+    },
+    {
+        "name": "Käseomelett mit Zwiebeln",
+        "dauer": "ca. 25 Minuten",
+        "portionen": "2",
+        "zutaten": [
+            "eier",
+            "käse",
+            "zwiebel"
+        ],
+        "zutaten_anzeige": [
+            "2 Eier",
+            "80 g Käse",
+            "1 Zwiebel"
+        ],
+        "anleitung": "Die Zutaten vorbereiten und klein schneiden. Danach alles in einer Pfanne oder einem Topf mit etwas Öl anbraten oder kochen. Mit Gewürzen abschmecken und einige Minuten weiter erhitzen, bis alles fertig ist. Anschließend warm servieren."
+    },
+    {
+        "name": "Tomaten-Kartoffel-Pfanne",
+        "dauer": "ca. 30 Minuten",
+        "portionen": "2",
+        "zutaten": [
+            "kartoffel",
+            "tomate",
+            "zwiebel"
+        ],
+        "zutaten_anzeige": [
+            "4 Kartoffeln",
+            "ca. 2 Tomaten",
+            "1 Zwiebel"
+        ],
+        "anleitung": "Die Zutaten vorbereiten und klein schneiden. Danach alles in einer Pfanne oder einem Topf mit etwas Öl anbraten oder kochen. Mit Gewürzen abschmecken und einige Minuten weiter erhitzen, bis alles fertig ist. Anschließend warm servieren."
+    },
+    {
+        "name": "Pasta-Auflauf mit Käse",
+        "dauer": "ca. 35 Minuten",
+        "portionen": "2",
+        "zutaten": [
+            "pasta",
+            "käse",
+            "tomate"
+        ],
+        "zutaten_anzeige": [
+            "200 g Pasta",
+            "ca. 2 Tomaten",
+            "80 g Käse"
+        ],
+        "anleitung": "Die Zutaten vorbereiten und klein schneiden. Danach alles in einer Pfanne oder einem Topf mit etwas Öl anbraten oder kochen. Mit Gewürzen abschmecken und einige Minuten weiter erhitzen, bis alles fertig ist. Anschließend warm servieren."
+    },
+    {
+        "name": "Kartoffel-Omelett",
+        "dauer": "ca. 15 Minuten",
+        "portionen": "2",
+        "zutaten": [
+            "kartoffel",
+            "eier",
+            "käse"
+        ],
+        "zutaten_anzeige": [
+            "4 Kartoffeln",
+            "2 Eier",
+            "80 g Käse"
+        ],
+        "anleitung": "Die Zutaten vorbereiten und klein schneiden. Danach alles in einer Pfanne oder einem Topf mit etwas Öl anbraten oder kochen. Mit Gewürzen abschmecken und einige Minuten weiter erhitzen, bis alles fertig ist. Anschließend warm servieren."
+    },
+    {
+        "name": "Pasta mit Ei und Tomaten",
+        "dauer": "ca. 20 Minuten",
+        "portionen": "2",
+        "zutaten": [
+            "pasta",
+            "eier",
+            "tomate"
+        ],
+        "zutaten_anzeige": [
+            "200 g Pasta",
+            "2 Eier",
+            "ca. 2 Tomaten"
+        ],
+        "anleitung": "Die Zutaten vorbereiten und klein schneiden. Danach alles in einer Pfanne oder einem Topf mit etwas Öl anbraten oder kochen. Mit Gewürzen abschmecken und einige Minuten weiter erhitzen, bis alles fertig ist. Anschließend warm servieren."
+    },
+    {
+        "name": "Käse-Kartoffeln aus der Pfanne",
+        "dauer": "ca. 25 Minuten",
+        "portionen": "2",
+        "zutaten": [
+            "kartoffel",
+            "käse",
+            "zwiebel"
+        ],
+        "zutaten_anzeige": [
+            "4 Kartoffeln",
+            "80 g Käse",
+            "1 Zwiebel"
+        ],
+        "anleitung": "Die Zutaten vorbereiten und klein schneiden. Danach alles in einer Pfanne oder einem Topf mit etwas Öl anbraten oder kochen. Mit Gewürzen abschmecken und einige Minuten weiter erhitzen, bis alles fertig ist. Anschließend warm servieren."
+    },
+    {
+        "name": "Tomaten-Pasta-Pfanne",
+        "dauer": "ca. 30 Minuten",
+        "portionen": "2",
+        "zutaten": [
+            "pasta",
+            "tomate",
+            "käse"
+        ],
+        "zutaten_anzeige": [
+            "200 g Pasta",
+            "ca. 2 Tomaten",
+            "80 g Käse"
+        ],
+        "anleitung": "Die Zutaten vorbereiten und klein schneiden. Danach alles in einer Pfanne oder einem Topf mit etwas Öl anbraten oder kochen. Mit Gewürzen abschmecken und einige Minuten weiter erhitzen, bis alles fertig ist. Anschließend warm servieren."
+    },
+    {
+        "name": "Rührei mit Tomaten",
+        "dauer": "ca. 35 Minuten",
+        "portionen": "2",
+        "zutaten": [
+            "eier",
+            "tomate",
+            "zwiebel"
+        ],
+        "zutaten_anzeige": [
+            "2 Eier",
+            "ca. 2 Tomaten",
+            "1 Zwiebel"
+        ],
+        "anleitung": "Die Zutaten vorbereiten und klein schneiden. Danach alles in einer Pfanne oder einem Topf mit etwas Öl anbraten oder kochen. Mit Gewürzen abschmecken und einige Minuten weiter erhitzen, bis alles fertig ist. Anschließend warm servieren."
+    },
+    {
+        "name": "Pasta mit geschmolzenem Käse",
+        "dauer": "ca. 15 Minuten",
+        "portionen": "2",
+        "zutaten": [
+            "pasta",
+            "käse",
+            "zwiebel"
+        ],
+        "zutaten_anzeige": [
+            "200 g Pasta",
+            "80 g Käse",
+            "1 Zwiebel"
+        ],
+        "anleitung": "Die Zutaten vorbereiten und klein schneiden. Danach alles in einer Pfanne oder einem Topf mit etwas Öl anbraten oder kochen. Mit Gewürzen abschmecken und einige Minuten weiter erhitzen, bis alles fertig ist. Anschließend warm servieren."
+    },
+    {
+        "name": "Kartoffeln mit Ei und Zwiebeln",
+        "dauer": "ca. 20 Minuten",
+        "portionen": "2",
+        "zutaten": [
+            "kartoffel",
+            "eier",
+            "zwiebel"
+        ],
+        "zutaten_anzeige": [
+            "4 Kartoffeln",
+            "2 Eier",
+            "1 Zwiebel"
+        ],
+        "anleitung": "Die Zutaten vorbereiten und klein schneiden. Danach alles in einer Pfanne oder einem Topf mit etwas Öl anbraten oder kochen. Mit Gewürzen abschmecken und einige Minuten weiter erhitzen, bis alles fertig ist. Anschließend warm servieren."
+    },
+    {
+        "name": "Tomaten-Käse-Kartoffeln",
+        "dauer": "ca. 25 Minuten",
+        "portionen": "2",
+        "zutaten": [
+            "kartoffel",
+            "tomate",
+            "käse"
+        ],
+        "zutaten_anzeige": [
+            "4 Kartoffeln",
+            "ca. 2 Tomaten",
+            "80 g Käse"
+        ],
+        "anleitung": "Die Zutaten vorbereiten und klein schneiden. Danach alles in einer Pfanne oder einem Topf mit etwas Öl anbraten oder kochen. Mit Gewürzen abschmecken und einige Minuten weiter erhitzen, bis alles fertig ist. Anschließend warm servieren."
+    },
+    {
+        "name": "Pasta mit würziger Tomatensoße",
+        "dauer": "ca. 30 Minuten",
+        "portionen": "2",
+        "zutaten": [
+            "pasta",
+            "tomate",
+            "zwiebel"
+        ],
+        "zutaten_anzeige": [
+            "200 g Pasta",
+            "ca. 2 Tomaten",
+            "1 Zwiebel"
+        ],
+        "anleitung": "Die Zutaten vorbereiten und klein schneiden. Danach alles in einer Pfanne oder einem Topf mit etwas Öl anbraten oder kochen. Mit Gewürzen abschmecken und einige Minuten weiter erhitzen, bis alles fertig ist. Anschließend warm servieren."
+    },
+    {
+        "name": "Käse-Rührei",
+        "dauer": "ca. 35 Minuten",
+        "portionen": "2",
+        "zutaten": [
+            "eier",
+            "käse",
+            "tomate"
+        ],
+        "zutaten_anzeige": [
+            "2 Eier",
+            "ca. 2 Tomaten",
+            "80 g Käse"
+        ],
+        "anleitung": "Die Zutaten vorbereiten und klein schneiden. Danach alles in einer Pfanne oder einem Topf mit etwas Öl anbraten oder kochen. Mit Gewürzen abschmecken und einige Minuten weiter erhitzen, bis alles fertig ist. Anschließend warm servieren."
+    },
+    {
+        "name": "Kartoffelpfanne mit Tomaten",
+        "dauer": "ca. 15 Minuten",
+        "portionen": "2",
+        "zutaten": [
+            "kartoffel",
+            "tomate",
+            "zwiebel"
+        ],
+        "zutaten_anzeige": [
+            "4 Kartoffeln",
+            "ca. 2 Tomaten",
+            "1 Zwiebel"
+        ],
+        "anleitung": "Die Zutaten vorbereiten und klein schneiden. Danach alles in einer Pfanne oder einem Topf mit etwas Öl anbraten oder kochen. Mit Gewürzen abschmecken und einige Minuten weiter erhitzen, bis alles fertig ist. Anschließend warm servieren."
+    },
+    {
+        "name": "Pasta mit Käse und Ei",
+        "dauer": "ca. 20 Minuten",
+        "portionen": "2",
+        "zutaten": [
+            "pasta",
+            "käse",
+            "eier"
+        ],
+        "zutaten_anzeige": [
+            "200 g Pasta",
+            "2 Eier",
+            "80 g Käse"
+        ],
+        "anleitung": "Die Zutaten vorbereiten und klein schneiden. Danach alles in einer Pfanne oder einem Topf mit etwas Öl anbraten oder kochen. Mit Gewürzen abschmecken und einige Minuten weiter erhitzen, bis alles fertig ist. Anschließend warm servieren."
+    },
+    {
+        "name": "Ofenkartoffeln mit Käse",
+        "dauer": "ca. 25 Minuten",
+        "portionen": "2",
+        "zutaten": [
+            "kartoffel",
+            "käse",
+            "tomate"
+        ],
+        "zutaten_anzeige": [
+            "4 Kartoffeln",
+            "ca. 2 Tomaten",
+            "80 g Käse"
+        ],
+        "anleitung": "Die Zutaten vorbereiten und klein schneiden. Danach alles in einer Pfanne oder einem Topf mit etwas Öl anbraten oder kochen. Mit Gewürzen abschmecken und einige Minuten weiter erhitzen, bis alles fertig ist. Anschließend warm servieren."
+    },
+    {
+        "name": "Tomaten-Zwiebel-Omelett",
+        "dauer": "ca. 30 Minuten",
+        "portionen": "2",
+        "zutaten": [
+            "eier",
+            "tomate",
+            "zwiebel"
+        ],
+        "zutaten_anzeige": [
+            "2 Eier",
+            "ca. 2 Tomaten",
+            "1 Zwiebel"
+        ],
+        "anleitung": "Die Zutaten vorbereiten und klein schneiden. Danach alles in einer Pfanne oder einem Topf mit etwas Öl anbraten oder kochen. Mit Gewürzen abschmecken und einige Minuten weiter erhitzen, bis alles fertig ist. Anschließend warm servieren."
+    },
+    {
+        "name": "Pasta mit Käsekruste",
+        "dauer": "ca. 35 Minuten",
+        "portionen": "2",
+        "zutaten": [
+            "pasta",
+            "käse",
+            "tomate"
+        ],
+        "zutaten_anzeige": [
+            "200 g Pasta",
+            "ca. 2 Tomaten",
+            "80 g Käse"
+        ],
+        "anleitung": "Die Zutaten vorbereiten und klein schneiden. Danach alles in einer Pfanne oder einem Topf mit etwas Öl anbraten oder kochen. Mit Gewürzen abschmecken und einige Minuten weiter erhitzen, bis alles fertig ist. Anschließend warm servieren."
+    },
+    {
+        "name": "Kartoffel-Zwiebel-Pfanne",
+        "dauer": "ca. 15 Minuten",
+        "portionen": "2",
+        "zutaten": [
+            "kartoffel",
+            "zwiebel",
+            "eier"
+        ],
+        "zutaten_anzeige": [
+            "4 Kartoffeln",
+            "2 Eier",
+            "1 Zwiebel"
+        ],
+        "anleitung": "Die Zutaten vorbereiten und klein schneiden. Danach alles in einer Pfanne oder einem Topf mit etwas Öl anbraten oder kochen. Mit Gewürzen abschmecken und einige Minuten weiter erhitzen, bis alles fertig ist. Anschließend warm servieren."
+    },
+    {
+        "name": "Tomatenpasta mit Käse",
+        "dauer": "ca. 20 Minuten",
+        "portionen": "2",
+        "zutaten": [
+            "pasta",
+            "tomate",
+            "käse"
+        ],
+        "zutaten_anzeige": [
+            "200 g Pasta",
+            "ca. 2 Tomaten",
+            "80 g Käse"
+        ],
+        "anleitung": "Die Zutaten vorbereiten und klein schneiden. Danach alles in einer Pfanne oder einem Topf mit etwas Öl anbraten oder kochen. Mit Gewürzen abschmecken und einige Minuten weiter erhitzen, bis alles fertig ist. Anschließend warm servieren."
+    },
+    {
+        "name": "Eierpfanne mit Kartoffeln",
+        "dauer": "ca. 25 Minuten",
+        "portionen": "2",
+        "zutaten": [
+            "eier",
+            "kartoffel",
+            "zwiebel"
+        ],
+        "zutaten_anzeige": [
+            "4 Kartoffeln",
+            "2 Eier",
+            "1 Zwiebel"
+        ],
+        "anleitung": "Die Zutaten vorbereiten und klein schneiden. Danach alles in einer Pfanne oder einem Topf mit etwas Öl anbraten oder kochen. Mit Gewürzen abschmecken und einige Minuten weiter erhitzen, bis alles fertig ist. Anschließend warm servieren."
+    },
+    {
+        "name": "Käse-Tomaten-Auflauf",
+        "dauer": "ca. 30 Minuten",
+        "portionen": "2",
+        "zutaten": [
+            "käse",
+            "tomate",
+            "kartoffel"
+        ],
+        "zutaten_anzeige": [
+            "4 Kartoffeln",
+            "ca. 2 Tomaten",
+            "80 g Käse"
+        ],
+        "anleitung": "Die Zutaten vorbereiten und klein schneiden. Danach alles in einer Pfanne oder einem Topf mit etwas Öl anbraten oder kochen. Mit Gewürzen abschmecken und einige Minuten weiter erhitzen, bis alles fertig ist. Anschließend warm servieren."
+    },
+    {
+        "name": "Pasta mit Zwiebeln und Käse",
+        "dauer": "ca. 35 Minuten",
+        "portionen": "2",
+        "zutaten": [
+            "pasta",
+            "zwiebel",
+            "käse"
+        ],
+        "zutaten_anzeige": [
+            "200 g Pasta",
+            "80 g Käse",
+            "1 Zwiebel"
+        ],
+        "anleitung": "Die Zutaten vorbereiten und klein schneiden. Danach alles in einer Pfanne oder einem Topf mit etwas Öl anbraten oder kochen. Mit Gewürzen abschmecken und einige Minuten weiter erhitzen, bis alles fertig ist. Anschließend warm servieren."
+    }
+]
